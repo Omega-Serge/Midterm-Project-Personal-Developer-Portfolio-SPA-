@@ -1,0 +1,36 @@
+.layout-b .intro,
+.layout-b .story {
+  direction: rtl;
+}
+
+.layout-b .intro > *,
+.layout-b .story > * {
+  direction: ltr;
+}
+
+.layout-c .intro {
+  grid-template-columns: 1fr;
+}
+
+.layout-c .big-image {
+  aspect-ratio: 16 / 9;
+}
+
+.layout-c .story {
+  grid-template-columns: 1fr 1fr;
+}
+
+.layout-c .side-box {
+  grid-column: 1 / -1;
+  padding: 14px 0 0;
+  border-left: 0;
+  border-top: var(--border) var(--text);
+}
+
+.layout-d .intro {
+  grid-template-columns: 1fr 2fr;
+}
+
+.layout-d .story {
+  grid-template-columns: 1fr 1fr 1fr;
+}

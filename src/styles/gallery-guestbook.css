@@ -1,0 +1,60 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.gallery .image-box {
+  aspect-ratio: 1 / 1;
+}
+
+.guestbook {
+  display: grid;
+  gap: 14px;
+}
+
+.guestbook form {
+  display: grid;
+  gap: 10px;
+}
+
+.guestbook input,
+.guestbook textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: var(--border) var(--text);
+}
+
+.guestbook button {
+  justify-self: start;
+  width: 64px;
+  height: 40px;
+  cursor: pointer;
+  color: var(--paper);
+  background: var(--accent);
+  border: 0;
+}
+
+.guestbook button::before {
+  content: "➤";
+}
+
+.guestbook ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guestbook li {
+  padding: 10px;
+  border: var(--border) var(--accent);
+}
+
+.guestbook p {
+  margin: 4px 0 0;
+}
