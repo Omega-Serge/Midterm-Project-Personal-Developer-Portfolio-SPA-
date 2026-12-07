@@ -1,0 +1,49 @@
+.bottom-tabs {
+  position: fixed;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  max-width: 96vw;
+  padding: 8px;
+  overflow-x: auto;
+  background: rgba(18, 18, 18, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  scrollbar-width: none;
+  z-index: 10;
+}
+
+.bottom-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.bottom-tabs button {
+  flex: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  color: #ffffff;
+  background: transparent;
+  border: 2px solid var(--tab-color);
+  border-radius: 999px;
+  font: 600 0.8rem system-ui, sans-serif;
+}
+
+.bottom-tabs button[aria-pressed="true"] {
+  color: #111111;
+  background: var(--tab-color);
+}
+
+.bottom-tabs button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .bottom-tabs button:hover {
+    color: #111111;
+    background: var(--tab-color);
+  }
+}

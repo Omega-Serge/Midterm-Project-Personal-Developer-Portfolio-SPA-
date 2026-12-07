@@ -1,0 +1,102 @@
+.hamburger-menu {
+  position: fixed;
+  top: calc(14px + env(safe-area-inset-top));
+  right: calc(14px + env(safe-area-inset-right));
+  z-index: 12;
+}
+
+.hamburger-button {
+  position: relative;
+  display: block;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--text);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.hamburger-button span {
+  position: absolute;
+  left: 12px;
+  width: 20px;
+  height: 2px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: transform 0.25s, opacity 0.2s, top 0.25s;
+}
+
+.hamburger-button span:nth-child(1) {
+  top: 14px;
+}
+
+.hamburger-button span:nth-child(2) {
+  top: 21px;
+}
+
+.hamburger-button span:nth-child(3) {
+  top: 28px;
+}
+
+.hamburger-menu[data-open="true"] span:nth-child(1) {
+  top: 21px;
+  transform: rotate(45deg);
+}
+
+.hamburger-menu[data-open="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-menu[data-open="true"] span:nth-child(3) {
+  top: 21px;
+  transform: rotate(-45deg);
+}
+
+.hamburger-button:focus-visible,
+.menu-go:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.menu-panel {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  display: grid;
+  gap: 8px;
+  width: min(300px, calc(100vw - 28px));
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body-font);
+  border: var(--border) var(--accent);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.menu-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.menu-label {
+  flex: 1;
+  padding: 6px 8px;
+  background: var(--paper);
+}
+
+.menu-go {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  color: #ffffff;
+  background: var(--accent);
+  border: 2px solid var(--text);
+}
+
+.menu-go::before {
+  content: "↓";
+}

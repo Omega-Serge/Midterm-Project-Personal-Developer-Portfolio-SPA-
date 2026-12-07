@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 28px 14px 112px;
+  padding-top: calc(28px + env(safe-area-inset-top));
+  padding-bottom: calc(112px + env(safe-area-inset-bottom));
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: background-color 0.4s;
+}
+
+.editable {
+  min-height: 1.4em;
+  overflow-wrap: anywhere;
+  outline: 1px dashed color-mix(in srgb, var(--text) 28%, transparent);
+  outline-offset: 2px;
+}
+
+.editable:focus {
+  outline: 2px solid var(--accent);
+}
