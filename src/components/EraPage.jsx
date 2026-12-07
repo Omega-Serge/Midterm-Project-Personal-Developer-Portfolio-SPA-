@@ -41,6 +41,7 @@ function EraPage({ era, content, hidden }) {
         <div className="column">
           <EditableText tag="h2" className="headline">{text.headline1}</EditableText>
           <EditableText className="article">{text.article1}</EditableText>
+          <ImageBox source={images.extra} className="extra-image" />
         </div>
       </section>
 

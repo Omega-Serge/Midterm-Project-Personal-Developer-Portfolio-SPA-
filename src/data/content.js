@@ -34,7 +34,7 @@ export const content = {
       gallery: ['', '', '', '', '', '']
     },
     text: {
-      title: 'OLIQUIANO, SERGE',
+      title: 'FEARLESS ERA',
       topLeft: '',
       topRight: '',
       headline1: '',
