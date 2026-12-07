@@ -1,17 +1,20 @@
 export const content = {
   debut: {
-    backgroundImage: '',
+    backgroundVideo: './images/debut.mp4',
     images: {
       hero: '',
+      extra:'',
       side: '',
       gallery: ['', '', '', '', '', '']
     },
     text: {
-      title: '',
-      topLeft: '',
-      topRight: '',
-      headline1: '',
-      article1: '',
+      title: 'Debut Era',
+      topLeft: 'DEBUT TV ALBUM',
+      topLeftBottom: 'Released 2006',
+      topRight: 'SECTION',
+      topRightBottom: 'BSIT 252',
+      headline1: 'WHERE MY STORY BEGINS',
+      article1: "My name is Serge Angelo B. Oliquiano, I am 20 years old and a student at APC. I was born on October 5, 2006, in Iloilo City, Philippines. I moved to Bicol when I was a toddler. I grew up there and made my best childhood memories mainly in Bicol, I moved to Manila for college. I moved to Manila for college. Now I'm staying and learning here, I occasionally go back to Bicol to visit my family, friends, and boyfriend. I enjoy listening to music, specifically Taylor Swift I also enjoy watching movies, specifically Marvel, DC, and Pokemon. I love exploring new places (gala) and discovering new spots.",
       headline2: '',
       article2: '',
       quote: '',
@@ -31,7 +34,7 @@ export const content = {
       gallery: ['', '', '', '', '', '']
     },
     text: {
-      title: '',
+      title: 'OLIQUIANO, SERGE',
       topLeft: '',
       topRight: '',
       headline1: '',
@@ -127,7 +130,7 @@ export const content = {
       gallery: ['', '', '', '', '', '']
     },
     text: {
-      title: '',
+      title: 'OLIQUIANO',
       topLeft: '',
       topRight: '',
       headline1: '',

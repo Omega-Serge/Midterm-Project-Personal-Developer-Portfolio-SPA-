@@ -23,9 +23,15 @@ function EraPage({ era, content, hidden }) {
   return (
     <main className={'era-page layout-' + era.layout} style={style} hidden={hidden}>
       <header className="header">
-        <EditableText className="header-box">{text.topLeft}</EditableText>
+      <div className="header-box">
+        <EditableText className="box-line">{text.topLeft}</EditableText>
+        <EditableText className="box-line">{text.topLeftBottom}</EditableText>
+        </div>        
         <EditableText tag="h1" className="title">{text.title}</EditableText>
-        <EditableText className="header-box">{text.topRight}</EditableText>
+        <div className="header-box">
+          <EditableText className="box-line">{text.topRight}</EditableText>
+          <EditableText className="box-line">{text.topRightBottom}</EditableText>
+          </div>      
       </header>
 
       <hr className="divider" />
@@ -58,7 +64,7 @@ function EraPage({ era, content, hidden }) {
           <div className="repeat-lines">
             {text.lines.map((line, index) => (
               <EditableText key={index}>{line}</EditableText>
-            ))}
+              ))}
           </div>
         </aside>
       </section>

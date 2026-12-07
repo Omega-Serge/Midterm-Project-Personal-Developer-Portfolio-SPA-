@@ -10,9 +10,34 @@ function App() {
   const currentEra = eras[currentIndex]
   const currentContent = content[currentEra.id]
 
+  const tintAmount = 0.55
+
   const pageStyle = {
+    position: 'relative',
+    zIndex: 0,
     background: currentEra.colors.background,
     backgroundImage: currentContent.backgroundImage ? `url(${currentContent.backgroundImage})` : undefined
+  }
+
+  const videoStyle = {
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    width: '100%',
+    height: '100%',
+    objectFit: 'cover',
+    zIndex: -1
+  }
+
+  const tintStyle = {
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    width: '100%',
+    height: '100%',
+    zIndex: -1,
+    background: currentEra.colors.background,
+    opacity: tintAmount
   }
 
   function pickEra(index) {
@@ -22,6 +47,21 @@ function App() {
 
   return (
     <div className="page" style={pageStyle}>
+      {currentContent.backgroundVideo && (
+        <>
+          <video
+            key={currentContent.backgroundVideo}
+            style={videoStyle}
+            src={currentContent.backgroundVideo}
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+          <div style={tintStyle} />
+        </>
+      )}
+
       {eras.map((era, index) => (
         <EraPage
           key={era.id}

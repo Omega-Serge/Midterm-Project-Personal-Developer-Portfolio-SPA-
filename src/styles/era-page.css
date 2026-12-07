@@ -23,10 +23,20 @@
 }
 
 .header-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 96px;
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
   border: var(--border) var(--text);
-  padding: 8px;
-  min-height: 72px;
-  font-size: 0.85rem;
+}
+
+.box-line {
+  width: 100%;
 }
 
 .title {
@@ -134,4 +144,8 @@ blockquote {
 
 .small-image {
   aspect-ratio: 1 / 1;
+}
+
+.extra-image {
+  aspect-ratio: 16 / 9;
 }

@@ -204,10 +204,10 @@ export const eras = [
     name: 'The Tortured Poets Department',
     layout: 'b',
     colors: {
-      background: '#d9d2c3',
-      paper: '#f3eee3',
-      text: '#1a1a1a',
-      accent: '#444444'
+      background: '#dcdcdc',
+      paper: '#ffffff',
+      text: '#000000',
+      accent: '#ebebeb'
     },
     fonts: {
       heading: "'Special Elite'",
@@ -226,7 +226,7 @@ export const eras = [
     colors: {
       background: '#ff7a2f',
       paper: '#fff0d9',
-      text: '#0d4d52',
+      text: '#eb5904',
       accent: '#f2a900'
     },
     fonts: {
