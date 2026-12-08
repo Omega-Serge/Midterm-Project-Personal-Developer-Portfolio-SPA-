@@ -161,3 +161,17 @@ blockquote {
     column-count: 1;
   }
 }
+
+#showgirl-story .side-box .article {
+  column-count: 2;
+  column-gap: 40px;
+  column-rule: 1px dotted var(--text);
+  min-height: 0;
+}
+
+@media (max-width: 720px) {
+  #showgirl-story .side-box .article {
+    column-count: 1;
+    column-rule: none;
+  }
+}
