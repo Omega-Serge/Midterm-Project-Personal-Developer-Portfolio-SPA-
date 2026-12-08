@@ -105,7 +105,7 @@ export const eras = [
     layout: 'a',
     colors: {
       background: '#050505',
-      paper: 'rgba(0, 0, 0, 0.62)',
+      paper: '#000000',
       text: '#ececec',
       accent: '#9a9a9a'
     },
@@ -195,7 +195,7 @@ export const eras = [
     },
     border: '1px solid',
     letterCase: 'uppercase',
-    letterSpacing: '0.3em',
+    letterSpacing: '0.12em',
     tilt: '0deg',
     imageFilter: 'saturate(0.9)'
   },
@@ -227,7 +227,7 @@ export const eras = [
       background: '#ff7a2f',
       paper: '#fff0d9',
       text: '#eb5904',
-      accent: '#f2a900'
+      accent: '#f27100'
     },
     fonts: {
       heading: "'Limelight'",
