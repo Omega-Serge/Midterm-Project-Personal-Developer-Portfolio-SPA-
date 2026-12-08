@@ -113,7 +113,7 @@ export const content = {
       hero: './images/1989a.jpg',
       extra: './images/1989b.jpg',
       side: './images/1989c.jpg',
-      gallery: ['./images/1989d.jpg', './images/1989e.jpg', './images/1989f.jpg', './images/1989g.jpg', './images/1989h.jpg', './images/1989i.jpg', './images/1989j.jpg']
+      gallery: ['./images/1989d.jpg', './images/1989e.jpg', './images/1989f.jpg', './images/1989g.jpg', './images/1989h.jpg', './images/1989i.jpg', './images/1989j.jpg', './images/1989k.jpg', './images/1989l.jpg']
     },
     text: {
       title: '1989 ERA',
@@ -137,10 +137,10 @@ export const content = {
   reputation: {
     backgroundVideo: './images/rep.mp4',
     images: {
-      hero: '',
-      extra: '',
-      side: '',
-      gallery: ['', '', '', '', '', '']
+      hero: './images/rep1.jpg',
+      extra: './images/rep2.jpg',
+      side: './images/rep3.jpg',
+      gallery: ['./images/rep4.jpg', './images/rep5.jpg', './images/rep6.jpg', './images/rep7.jpg', './images/rep8.jpg', './images/rep9.jpg']
     },
     text: {
       title: 'REPUTATION ERA',
@@ -149,15 +149,15 @@ export const content = {
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
       headline1: "WHAT'S BENEATH IN THE DARK",
-      article1: '',
-      headline2: '',
-      article2: '',
-      quote: '',
-      note: '',
+      article1: "For me, *reputation* represents a love that exists beyond society's expectations, judgments, and the opinions of others. It tells the story of two men who found something meaningful in each other, even when the world around them struggled to accept their relationship. While their families and society may disagree, their feelings remind us that love should not be measured by other people's approval or defined by the labels they place upon us. Sometimes, the world sees only what it wants to believe, without knowing the stories, sacrifices, and emotions hidden behind closed doors. Like the darker and more mysterious atmosphere of *reputation*, this chapter represents choosing to hold on to what matters despite the noise of criticism and judgment. It is about finding someone who makes you feel accepted, understood, and valued, especially in a world where being yourself is not always easy. A person's reputation should never determine their worth, and other people's opinions should never erase the beauty of a genuine connection. In the end, love is not about proving something to society; it is about being honest with yourself and finding the courage to embrace who you are, even when not everyone understands.",
+      headline2: 'LOVE BEFORE REPUTATION',
+      article2: "For me, *reputation* represents a love that stands beyond society's judgments and expectations. It tells the story of two men who found happiness in each other despite the disapproval of their families and the people around them. It reminds us that love should never be defined by labels, reputation, or other people's opinions. Sometimes, the most meaningful connections are those that teach us to embrace who we are, stand by what we feel, and find courage even when the world does not understand.",
+      quote: "“It was the best of times, the worst of crimes”",
+      note: "Love beyond other people's opinions.",
       sideTitle: 'REPUTATION TV TRACKLIST',
       sideText: "...Ready for It?, End Game, I Did Something Bad, Don't Blame Me, Delicate, Look What You Made Me Do, So It Goes..., Gorgeous, Getaway Car, King of My Heart, Dancing with Our Hands Tied, Dress, This Is Why We Can't Have Nice Things, Call It What You Want, New Year's Day, I Don't Wanna Live Foreve, This Is What Your Came For, The Joker And The Queen",
       lines: ['TAYLOR SWIFT', 'REPUTATION TV', 'SNAKE BRACELET', 'SNAKE'],
-      footer: '',
+      footer: "Beyond the Noise, Beyond the Reputation. At the end of this chapter, I have learned that not every love story needs the approval of the world to be meaningful. There will always be people who question, judge, and misunderstand what they cannot fully see or understand, but that should never take away the value of what two people genuinely feel for each other. Life is too short to spend it pretending to be someone we are not just to meet society's expectations. We all deserve to be accepted, respected, and appreciated for who we truly are. A reputation can be shaped by rumors, opinions, and assumptions, but our character is shown through our actions, our choices, and the way we treat the people we care about. No matter how difficult the journey becomes, may we never allow the fear of judgment to silence our happiness or make us ashamed of our true selves. After all, the most beautiful kind of love is one that gives us the freedom to be ourselves without having to hide. And if the world refuses to understand our story, that does not mean our story is any less worth telling. **Because beyond every judgment, every label, and every reputation, we are still deserving of love, acceptance, and the freedom to live honestly.",
       menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
