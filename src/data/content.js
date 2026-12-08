@@ -175,41 +175,44 @@ export const content = {
       topLeftBottom: 'Released 2019',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
-      headline1: '',
-      article1: '',
-      headline2: '',
-      article2: '',
-      quote: '',
-      note: '',
-      sideTitle: '',
-      sideText: '',
-      lines: ['', '', '', ''],
-      footer: '',
-      menu: ['', '', '', '']
+      headline1: 'A MESSAGE TO LOVE ITSELFT',
+      article1: "For me, Lover represents the beauty of love in its purest form. It reminds me that love is not always about grand gestures, perfect moments, or a fairy-tale ending; sometimes, it is found in the smallest things, such as remembering the little details, sharing laughter, offering comfort, and choosing to stay through both good and difficult days. Love is about finding someone with whom you can be completely yourself, someone who accepts your imperfections, understands your feelings, and makes even the most ordinary moments feel special. It teaches us that genuine love should never make us feel that we need to change who we are just to be worthy of affection. Instead, it should give us a sense of peace, warmth, and belonging. Like the soft and colorful atmosphere of Lover, this chapter reminds me to appreciate every form of love in my life, whether it comes from family, friends, or someone special. It is also a reminder that love takes patience, understanding, trust, and effort from both sides. Not every day will be perfect, and not every story will happen the way we imagined, but that does not make love any less beautiful. In the end, love is not simply about finding the right person, it is about building meaningful connections, appreciating the people who make our lives brighter, and choosing kindness even when things become difficult. Because love is not measured by how perfect a moment looks, but by how deeply we care, how sincerely we understand, and how willingly we make room for one another in our lives. This is also a message for love itself",
+      headline2: 'SEEING THE BRIGHT SIDE',
+      article2: "For me, Lover represents love in its purest form, found in the little things, shared laughter, comfort, and the people who make life more meaningful. It reminds me that genuine love is built on trust, patience, understanding, and acceptance. Love should make us feel appreciated for who we truly are, without having to pretend to be someone else. After all, love is not about perfection, it is about choosing to care, grow, and create beautiful memories together.",
+      quote: "Can I go where you go?",
+      note: "Love could be burning red but it could also be golden.",
+      sideTitle: 'LOVER TRACKLIST',
+      sideText: "I Forgot That You Existed, Cruel Summer, Lover, The Man, The Archer, I Think He Knows, Miss Americana & the Heartbreak Prince, Paper Rings, Cornelia Street, Death by a Thousand Cuts, London Boy, Soon You'll Get Better, False God, You Need to Calm Down, Afterglow, ME!, It's Nice to Have a Friend, Daylight, All Of The Girls You Loved Before, Christmas Tree Farm, Only The Young, Beautiful Ghost",
+      lines: ['TAYLOR SWIFT', 'LOVER', 'FRIENDSHIP BRACELET', 'BUTTERFLY'],
+      footer: "A love worth celebrating as it is, as this chapter comes to an end, I am reminded that love is one of the most beautiful parts of being human. It comes in many forms, through family, friendships, and the special people who enter our lives and leave meaningful memories behind. Love teaches us to become more patient, understanding, forgiving, and accepting. It reminds us that we do not need perfect people or perfect moments to experience something meaningful. What matters most is having genuine connections with people who make us feel valued, supported, and appreciated. As life continues to unfold, I hope to never take these little moments for granted, whether it is a simple conversation, a shared laugh, a warm memory, or the comfort of knowing someone is there. We may not always have the same people beside us throughout every chapter, but the love and lessons they leave behind will always be part of our story. And perhaps that is what makes love so special: it gives ordinary moments extraordinary meaning. May we never stop giving love, receiving love, and appreciating the people who make life worth celebrating. This is the last message to love itself.",
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
   folklore: {
-    backgroundImage: '',
+    backgroundVideo: './images/folklore.mp4',
     images: {
-      hero: '',
-      side: '',
-      gallery: ['', '', '', '', '', '']
+      hero: './images/folklore.jpg',
+      extra: './images/folklore1.jpg',
+      side: './images/folklore2.jpg',
+      gallery: ['./images/folklore3.jpg', './images/folklore4.jpg', './images/folklore5.jpg', './images/folklore6.jpg', './images/folklore7.jpg', './images/folklore8.jpg']
     },
     text: {
-      title: '',
-      topLeft: '',
-      topRight: '',
-      headline1: '',
-      article1: '',
-      headline2: '',
-      article2: '',
-      quote: '',
-      note: '',
-      sideTitle: '',
-      sideText: '',
-      lines: ['', '', '', ''],
-      footer: '',
-      menu: ['', '', '', '']
+      title: 'FOLKLORE ERA',
+      topLeft: 'FOLKLORE ALBUM',
+      topLeftBottom: 'Released 2020',
+      topRight: 'SECTION',
+      topRightBottom: 'BSIT 252',
+      headline1: 'THE STORY OF A LIFETIME',
+      article1: "For me, folklore represents the stories that live behind every photograph, every memory, and every chapter of my family's life. It reminds me that every family has its own collection of stories, some filled with laughter and happiness, while others carry lessons, struggles, sacrifices, and moments that are not always seen by the outside world. Behind every picture is a little piece of our history, capturing people, places, and experiences that have helped shape who we are today. Some memories may seem ordinary when they happen, but as time passes, we realize how precious they truly are. Like the storytelling and nostalgic atmosphere of folklore, I see my family's journey as a collection of stories worth remembering and sharing, even the ones that were never written down. Every smile, celebration, gathering, and simple moment holds a meaning that goes beyond what a photograph can show. As the years pass, we may grow older, change, and follow different paths, but the memories we create together will always remain part of our story. I have learned that a family's history is not measured only by the years they have spent together, but by the love, experiences, and lessons they have shared along the way. Because behind every photograph is a story, behind every story is a memory, and behind every memory is a piece of the people and love that make a family what it is.",
+      headline2: 'BEHIND THE STORY',
+      article2: "For me, folklore represents the stories and memories hidden behind every family photograph. Every picture holds a piece of our history, filled with laughter, challenges, sacrifices, and moments that shaped who we are today. It reminds me that even the simplest memories can become the most meaningful as time passes. Like a collection of stories passed through generations, my family's journey will always be worth remembering, because behind every photograph is a story, and behind every story is a lifetime of love, caring, and cherish. Every image in this folklore era has its own specific story and meaning that I will and forever remember and cherish the most.",
+      quote: '"Please picture me in the trees I hit my peak at seven feet in the swing"',
+      note: "Pictures and photographs also tell story behind its images.",
+      sideTitle: 'FOLKLORE TRACKLIST',
+      sideText: "the 1, cardigan, the last great american dynasty, exile, my tears ricochet, mirrorball, seven, august, this is me trying, illicit affairs, invisible string, mad woman, epiphany, betty, peace, hoax, the lakes, Carolina",
+      lines: ['TAYLOR SWIFT', 'FOLKLORE', 'MIRRORBALL', 'DRAGONFLY'],
+      footer: "And as I look back on these memories, I am reminded that time may change the people, places, and moments around us, but the stories we share will always have a special place in our hearts. A photograph and every picture tell stories behind their images, capturing emotions, experiences, and little pieces of our lives that words sometimes cannot fully explain. Some may show laughter, happiness, and innocent childhood moments, while others hold memories of challenges, sacrifices, growth, and experiences that have shaped our family throughout the years. Every image carries a story of its own, reminding us of the people who were once beside us, the places we have visited, the celebrations we have shared, and even the simplest days that we never realized would become precious memories. Sometimes, we look at an old photograph and find ourselves remembering things we almost forgot, bringing back feelings and stories that seemed to belong to another lifetime. It reminds me that growing up means leaving certain moments behind, but it does not mean losing the memories that made those moments special. As the years pass, we may change, discover new paths, meet new people, and create different experiences, but the memories we have built with our family will always remain a part of who we are. We may never be able to return to those exact moments, hear the same laughter, or experience those days in the same way again, but we can always revisit them through the photographs we keep and the stories we continue to share. Like the storytelling and nostalgic feeling of folklore, I believe that every family has a lifetime of stories worth telling, even those that were never written in books or captured perfectly in pictures. Some stories are passed down through conversations, some are remembered through old photographs, and others live quietly in the hearts of the people who experienced them. And perhaps that is the beauty of it all, our memories do not have to be extraordinary to be meaningful. Sometimes, the smallest and most ordinary moments become the stories we treasure the most. May we continue to capture these moments, appreciate the people around us, and create new memories that future generations can look back on with the same warmth and happiness. After all, even when time moves forward and the pages of our lives continue to turn, the love, lessons, and stories behind every photograph will always remain part of our family's history.",
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
   evermore: {
@@ -233,7 +236,7 @@ export const content = {
       sideText: '',
       lines: ['', '', '', ''],
       footer: '',
-      menu: ['', '', '', '']
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
   midnights: {
@@ -241,7 +244,7 @@ export const content = {
     images: {
       hero: '',
       side: '',
-      gallery: ['', '', '', '', '', '']
+      gallery: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     },
     text: {
       title: '',
@@ -257,7 +260,7 @@ export const content = {
       sideText: '',
       lines: ['', '', '', ''],
       footer: '',
-      menu: ['', '', '', '']
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
   ttpd: {
@@ -281,7 +284,7 @@ export const content = {
       sideText: '',
       lines: ['', '', '', ''],
       footer: '',
-      menu: ['', '', '', '']
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   },
   showgirl: {
@@ -305,7 +308,7 @@ export const content = {
       sideText: '',
       lines: ['', '', '', ''],
       footer: '',
-      menu: ['', '', '', '']
+      menu: ['ABOUT', 'DISCRIPTION', 'PICTURES', 'INFO']
     }
   }
 }
