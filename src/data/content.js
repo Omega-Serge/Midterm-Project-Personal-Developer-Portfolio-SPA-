@@ -36,7 +36,7 @@ export const content = {
     },
     text: {
       title: 'FEARLESS ERA',
-      topLeft: 'FEARLESS TV',
+      topLeft: 'FEARLESS TV ALBUM',
       topLeftBottom: 'Released 2008',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
@@ -63,7 +63,7 @@ export const content = {
     },
     text: {
       title: 'SPEAK NOW ERA',
-      topLeft: 'SPEAK NOW TV',
+      topLeft: 'SPEAK NOW TV ALBUM',
       topLeftBottom: 'Released 2010',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
@@ -90,7 +90,7 @@ export const content = {
     },
     text: {
       title: 'RED ERA',
-      topLeft: 'Red TV',
+      topLeft: 'Red TV ALBUM',
       topLeftBottom: 'Released 2012',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
@@ -117,7 +117,7 @@ export const content = {
     },
     text: {
       title: '1989 ERA',
-      topLeft: '1989 TV',
+      topLeft: '1989 TV ALBUM',
       topLeftBottom: 'Released 2014',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
@@ -144,7 +144,7 @@ export const content = {
     },
     text: {
       title: 'REPUTATION ERA',
-      topLeft: 'REPUTATION TV',
+      topLeft: 'REPUTATION TV ALBUM',
       topLeftBottom: 'Released 2017',
       topRight: 'SECTION',
       topRightBottom: 'BSIT 252',
@@ -162,16 +162,19 @@ export const content = {
     }
   },
   lover: {
-    backgroundImage: '',
+    backgroundVideo: './images/lover.mp4',
     images: {
-      hero: '',
-      side: '',
-      gallery: ['', '', '', '', '', '']
+      hero: './images/lover.jpg',
+      extra: './images/lover1.jpg',
+      side: './images/lover2.jpg',
+      gallery: ['./images/lover3.jpg', './images/lover4.jpg', './images/lover5.jpg', './images/lover6.jpg', './images/lover7.jpg', './images/lover8.jpg']
     },
     text: {
-      title: '',
-      topLeft: '',
-      topRight: '',
+      title: 'LOVER ERA',
+      topLeft: 'LOVER ALBUM',
+      topLeftBottom: 'Released 2019',
+      topRight: 'SECTION',
+      topRightBottom: 'BSIT 252',
       headline1: '',
       article1: '',
       headline2: '',
