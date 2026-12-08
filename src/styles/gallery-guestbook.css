@@ -58,3 +58,34 @@
 .guestbook p {
   margin: 4px 0 0;
 }
+
+.era-page .guestbook {
+  display: block;
+  width: 100%;
+}
+
+.era-page .guestbook form {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+.era-page .guestbook-title {
+  width: 100%;
+  padding: 14px;
+  text-align: center;
+  font-family: var(--heading-font);
+  font-size: 1.3rem;
+  text-transform: var(--letter-case);
+  letter-spacing: var(--letter-spacing);
+  border: var(--border) var(--text);
+}
+
+.era-page .guestbook textarea {
+  display: block;
+  width: 100%;
+}
+
+.era-page .guestbook ul {
+  margin-top: 14px;
+}

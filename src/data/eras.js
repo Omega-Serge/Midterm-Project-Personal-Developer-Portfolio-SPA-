@@ -105,7 +105,7 @@ export const eras = [
     layout: 'a',
     colors: {
       background: '#050505',
-      paper: 'rgba(0, 0, 0, 0.62)',
+      paper: '#000000',
       text: '#ececec',
       accent: '#9a9a9a'
     },
